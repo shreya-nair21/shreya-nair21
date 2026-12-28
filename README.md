@@ -1,74 +1,46 @@
-<div align="center">
+<p align="center"><img src="banner.png" alt="Shreya Nair" width="100%"></p>
 
-# Shreya Nair
+<h3 align="center">SAP + Full-Stack Developer · Computer Science, Class of 2027</h3>
 
-**Full Stack Developer • Software Engineering Enthusiast**
-
-Building scalable web applications and solving real-world problems through clean, efficient code.
-
-
-</div>
-
----
-
-## About
-
-I'm a Computer Science Engineering student with an interest in backend development, full-stack applications, and software engineering.
-
-I enjoy building end-to-end applications, designing REST APIs, solving algorithmic problems, and exploring scalable system architecture.
+<p align="center">
+  <a href="https://shreyanair21.netlify.app"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/shreya-nair-44ba652b4/"><b>LinkedIn</b></a> ·
+  <a href="https://leetcode.com/u/_rayskz_99/"><b>LeetCode</b></a> ·
+  <a href="mailto:shreyanair2104@gmail.com"><b>Email</b></a>
+</p>
 
 ---
 
-## Tech Stack
+### Hi there 👋
 
-**Languages**
+I’m a final-year Computer Science student at Parul University. I build business applications with **SAP Fiori** and **ABAP**, and web products with the **MERN stack**. I like turning real problems into clean, working software.
 
-`Python` • `Java` • `C++` • `JavaScript` • `SQL`
+### 🛠️ Toolbox
 
-**Frontend**
+**SAP**  
+![ABAP](https://img.shields.io/badge/ABAP-1a1a1a?style=for-the-badge&logo=sap&logoColor=7cf294) ![Fiori](https://img.shields.io/badge/Fiori-1a1a1a?style=for-the-badge&logo=sap&logoColor=7cf294) ![SAPUI5](https://img.shields.io/badge/SAPUI5-1a1a1a?style=for-the-badge&logo=sap&logoColor=7cf294) ![OData](https://img.shields.io/badge/OData-1a1a1a?style=for-the-badge&logoColor=7cf294) ![Joule Studio](https://img.shields.io/badge/Joule_Studio-1a1a1a?style=for-the-badge&logoColor=7cf294)
 
-`React` • `TypeScript` • `HTML` • `CSS`
+**Full-stack**  
+![React](https://img.shields.io/badge/React-1a1a1a?style=for-the-badge&logo=react&logoColor=7cf294) ![Node.js](https://img.shields.io/badge/Node.js-1a1a1a?style=for-the-badge&logo=nodedotjs&logoColor=7cf294) ![Express](https://img.shields.io/badge/Express-1a1a1a?style=for-the-badge&logo=express&logoColor=7cf294) ![MongoDB](https://img.shields.io/badge/MongoDB-1a1a1a?style=for-the-badge&logo=mongodb&logoColor=7cf294) ![FastAPI](https://img.shields.io/badge/FastAPI-1a1a1a?style=for-the-badge&logo=fastapi&logoColor=7cf294)
 
-**Backend**
+**Languages**  
+![Python](https://img.shields.io/badge/Python-1a1a1a?style=for-the-badge&logo=python&logoColor=7cf294) ![Java](https://img.shields.io/badge/Java-1a1a1a?style=for-the-badge&logo=openjdk&logoColor=7cf294) ![C++](https://img.shields.io/badge/C++-1a1a1a?style=for-the-badge&logo=cplusplus&logoColor=7cf294) ![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=for-the-badge&logo=javascript&logoColor=7cf294)
 
-`Node.js` • `Express.js` • `FastAPI`
+### 🚀 Featured projects
 
-**Databases**
+| Project | What it does | Built with |
+|---|---|---|
+| [Sales 360 Command Center](https://github.com/shreya-nair21/Sales-360-command-center) | Sales dashboard with filtering and real-time KPIs | SAPUI5, OData |
+| [Fiori List Report](https://github.com/shreya-nair21/7_fiori-) | List report app made in SAP Business Application Studio | SAP Fiori, OData V2 |
+| [Tomato](https://github.com/shreya-nair21/Tomato) | Food delivery app with checkout and admin dashboard | MERN, JWT |
+| [CodeSprint](https://github.com/shreya-nair21/CodeSprint) | Coding platform with code execution and AI analysis | React, Node, Gemini |
+| [VitalGuard](https://github.com/shreya-nair21/VitalGuard) | Patient risk prediction from vital signs | React, FastAPI, scikit-learn |
 
-`MongoDB` • `SQLite`
+### 🏅 Certifications
 
-**Tools**
-
-`Git` • `GitHub` • `Postman` • `VS Code`
-
----
-
-## Featured Projects
-
-### CodeSprint
-A modern coding platform with an online code editor, AI-powered code analysis, remote code execution, and live leaderboards.
-
-**Tech:** React · Node.js · Express · MongoDB · Gemini API · JDoodle API
-
----
-
-### VitalGuard
-Machine learning-powered healthcare platform for patient risk assessment with secure authentication and real-time prediction.
-
-**Tech:** React · TypeScript · FastAPI · SQLite · Scikit-learn
+- **SAP:** ABAP · Fiori · Generative AI · Joule Studio
+- **NPTEL:** Computer Networks and Internet Protocols
 
 ---
 
-### Tomato
-Full-stack food delivery application featuring authentication, online payments, and an administrative dashboard.
-
-**Tech:** MERN · JWT · Razorpay
-
----
-
-
-## Connect
-
-- **LinkedIn:** https://linkedin.com/in/shreya-nair-44ba652b4/
-- **GitHub:** https://github.com/shreya-nair21
-- **Email:** shreyanair2104@gmail.com
+<p align="center">🐱 Thanks for stopping by. Let’s build something together.</p>
